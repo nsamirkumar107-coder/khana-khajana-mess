@@ -1,0 +1,6 @@
+{
+  "name": "Khana Khajana Mess",
+  "description": "Daily food routine, monthly plans, and contact details for Khana Khajana Mess in Ithadhi, Buxar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
